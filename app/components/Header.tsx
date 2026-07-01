@@ -33,7 +33,7 @@ const Header = () => {
       <header 
         className={`fixed top-0 left-0 w-full z-[120] transition-all duration-500 px-6 lg:px-16 ${
           scrolled 
-            ? "py-4 bg-slate-950/90 backdrop-blur-md border-b border-white/5 shadow-lg" 
+            ? "py-4 bg-slate-950/90 backdrop-blur-md  shadow-lg" 
             : "py-8 bg-transparent"
         }`}
       >
@@ -50,12 +50,12 @@ const Header = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-12">
+          <nav className="hidden lg:flex items-center gap-9 xl:gap-11">
             {navItems.map((item) => (
               <a 
                 key={item.name} 
                 href={item.href} 
-                className={`text-[11px] font-black uppercase tracking-[0.2em] transition-all duration-300 relative group ${
+                className={`text-[13px] font-black uppercase tracking-[0.08em] transition-all duration-300 relative group ${
                   scrolled ? "text-slate-200" : "text-white"
                 } hover:text-emerald-500`}
               >
@@ -69,7 +69,7 @@ const Header = () => {
           <div className="flex items-center gap-6">
             <a 
               href="#contact"
-              className={`hidden sm:block font-black uppercase tracking-widest text-[10px] px-8 py-3 rounded-xl transition-all duration-300 active:scale-95 ${
+              className={`hidden sm:block font-black uppercase tracking-[0.08em] text-[12px] px-7 py-3.5 rounded-xl transition-all duration-300 active:scale-95 ${
                 scrolled 
                   ? "bg-emerald-500 text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-400" 
                   : "bg-white text-slate-950 hover:bg-emerald-500 hover:text-white"

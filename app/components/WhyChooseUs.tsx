@@ -38,9 +38,9 @@ const WhyChooseUs = () => {
               <span className="w-8 h-[1px] bg-emerald-600"></span> 
               ჩვენი უპირატესობები
             </h3>
-            <h2 className="text-3xl md:text-6xl font-black uppercase tracking-tighter text-slate-900 leading-[0.9] mb-8">
+            <h2 className="text-3xl md:text-6xl font-black uppercase tracking-tighter text-slate-900 mb-8">
               რატომ ირჩევენ <br /> 
-              <span className="text-emerald-500 italic">Dental M</span>-ს?
+              <span className="text-emerald-500">Dental M</span>-ს?
             </h2>
             <p className="text-slate-500 text-lg max-w-md font-medium leading-relaxed mb-10">
               ჩვენ ვქმნით გარემოს, სადაც ინოვაციური სტომატოლოგია და პაციენტზე ზრუნვა ერთმანეთს ხვდება.
@@ -73,7 +73,7 @@ const WhyChooseUs = () => {
                 }`}>
                   {item.icon}
                 </div>
-                <h4 className="text-xl font-black uppercase tracking-tighter mb-4 italic leading-tight">
+                <h4 className="text-xl font-black uppercase tracking-tighter mb-4">
                   {item.title}
                 </h4>
                 <p className={`text-sm leading-relaxed font-medium ${

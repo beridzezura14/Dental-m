@@ -1,50 +1,114 @@
 "use client";
-// import ToothScene from "./ToothModel";
+
+import { useEffect, useRef } from "react";
+import gsap from "gsap";
 
 export default function Hero() {
+  const sectionRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({
+        defaults: {
+          ease: "power3.out",
+          duration: 1.1,
+        },
+      });
+
+      tl.from(".hero-photo", {
+        opacity: 0,
+        scale: 1.08,
+        x: 80,
+        duration: 1.4,
+      })
+        .from(
+          ".hero-title-line",
+          {
+            y: 90,
+            opacity: 0,
+            stagger: 0.12,
+            duration: 1,
+          },
+          "-=0.9"
+        )
+        .from(
+          ".hero-desc",
+          {
+            y: 30,
+            opacity: 0,
+          },
+          "-=0.55"
+        )
+        .from(
+          ".hero-card",
+          {
+            y: 50,
+            opacity: 0,
+            scale: 0.94,
+          },
+          "-=0.45"
+        );
+
+      gsap.to(".hero-card", {
+        y: -10,
+        duration: 2.4,
+        ease: "sine.inOut",
+        // repeat: -1,
+        // yoyo: true,
+      });
+    }, sectionRef);
+
+    return () => ctx.revert();
+  }, []);
+
   return (
-    <section 
-      // *** გრადიენტი: შავი -> მუქი მწვანე -> შავი ***
+    <section
+      ref={sectionRef}
       className="relative w-full h-[100dvh] lg:h-screen bg-gradient-to-tl from-black via-[#052c1e] to-black overflow-hidden"
     >
-      {/* 3D სცენა */}
-      {/* <ToothScene /> */}
+      <div className="absolute inset-0 z-20 pointer-events-none">
+        <img
+          src="/about.jpeg"
+          alt="Dental M doctor treating a patient"
+          className="hero-photo absolute inset-y-0 right-0 hidden h-full w-[68vw] object-cover object-center opacity-90 xl:block"
+        />
+        {/* <div className="absolute inset-0 hidden bg-gradient-to-r from-black via-[#052c1e]/92 via-45% to-transparent xl:block" /> */}
+        <div className="absolute inset-0 hidden bg-gradient-to-b from-black/55 via-transparent to-black/15 xl:block" /> 
+      </div>
 
-      {/* Hero ტექსტი ფონზე (დიდი და გამჭვირვალე) */}
-      {/* <div className="hidden 2xl:flex absolute inset-0 items-center justify-center pointer-events-none z-20">
-        <h1 className="text-white text-[8vw] font-black uppercase tracking-tighter opacity-10 select-none text-center leading-none">
-          იდეალური <br /> ღიმილი
-        </h1>
-      </div> */}
-
-      {/* წინა პლანზე არსებული ტექსტური კონტენტი */}
-      <div className="absolute inset-0 flex flex-col justify-between mt-20 p-8 md:p-16 z-30 pointer-events-none">
-        
-        {/* ზედა მარცხენა ბლოკი */}
-        <div className="max-w-xl">
-          <h2 className="text-white text-4xl md:text-5xl lg:text-6xl 2xl:text-8xl font-extrabold leading-[1.2] tracking-tighter uppercase italic mt-10 lg:mt-0 l">
-            იგრძენი თავი! <br /> 
-            <span className="not-italic text-emerald-500">თავდაჯერებულად</span>
+      <div className="absolute inset-0 p-8 md:p-16 z-30 pointer-events-none">
+        <div className="hero-copy absolute left-8 md:left-16 top-1/2 -translate-y-1/2 ">
+          <h2 className="text-white text-3xl md:text-5xl lg:text-6xl 2xl:text-7xl font-extrabold tracking-tighter uppercase overflow-hidden">
+            <span className="hero-title-line block">იგრძენი თავი!</span>
+            <span className="hero-title-line block text-emerald-500">
+              თავდაჯერებულად
+            </span>
           </h2>
-          <p className="text-white/70 mt-6 max-w-sm text-sm md:text-base leading-relaxed font-medium">
-            თქვენი სტომატოლოგიური ჯანმრთელობა ჩვენი პრიორიტეტია. 
+
+          <p className="hero-desc text-white/70 mt-6 max-w-sm text-sm md:text-base leading-relaxed font-medium">
+            თქვენი სტომატოლოგიური ჯანმრთელობა ჩვენი პრიორიტეტია.
             გამოსცადეთ თანამედროვე ტექნოლოგიები Dental M-ში.
           </p>
         </div>
-        
-        {/* ქვედა ბლოკი - ექიმის ბარათი */}
-        <div className="flex justify-between items-end">
-          <div className="bg-white/5 backdrop-blur-2xl p-6 rounded-[2rem] border border-white/10 text-white min-w-[280px] shadow-2xl">
+
+        {/* <div className="absolute left-8 right-8 bottom-8 md:left-16 md:right-16 md:bottom-16 flex justify-between items-end">
+          <div className="hero-card bg-white/5 backdrop-blur-2xl p-6 rounded-[2rem] border border-white/10 text-white min-w-[280px] shadow-2xl">
             <div className="flex items-center gap-2 mb-3">
               <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
-              <p className="text-[10px] uppercase opacity-60 tracking-[0.3em] font-bold">გამოცდილი ექიმები</p>
+              <p className="text-[10px] uppercase opacity-60 tracking-[0.3em] font-bold">
+                გამოცდილი ექიმები
+              </p>
             </div>
-            <p className="text-2xl font-black tracking-tight">დრ. ნინო კაპანაძე</p>
-            <p className="text-xs opacity-80 mt-1 w-[250px] font-medium text-emerald-400">კბილების მხატვრული რესტავრაციისა და ენდოდონტიის ექსპერტი.</p>
+
+            <p className="text-2xl font-black tracking-tight">
+              დრ. ნინო კაპანაძე
+            </p>
+
+            <p className="text-xs opacity-80 mt-1 w-[250px] font-medium text-emerald-400">
+              კბილების მხატვრული რესტავრაციისა და ენდოდონტიის ექსპერტი.
+            </p>
           </div>
-          
-          {/* აქ შეიძლება დაემატოს სოციალური ქსელები ან სხვა პატარა ელემენტი */}
-        </div>
+        </div> */}
       </div>
     </section>
   );

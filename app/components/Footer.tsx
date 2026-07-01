@@ -12,7 +12,7 @@ const Footer = () => {
           {/* ბრენდის ნაწილი */}
           <div className="lg:col-span-5">
             <h2 className="text-4xl font-black uppercase tracking-tighter mb-8">
-              DENTAL <span className="text-emerald-500 italic">M</span>
+              DENTAL <span className="text-emerald-500">M</span>
             </h2>
             <p className="text-slate-400 text-lg leading-relaxed max-w-sm mb-10 font-medium">
               უმაღლესი ხარისხის სტომატოლოგიური მომსახურება, ციფრული სიზუსტე და თქვენზე მორგებული გარემო.

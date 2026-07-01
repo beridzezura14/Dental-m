@@ -24,9 +24,9 @@ const Lab = () => {
               <span className="w-8 h-[1px] bg-emerald-600"></span> 
               Dental M Lab
             </h3>
-            <h2 className="text-3xl md:text-6xl font-black uppercase tracking-tighter text-slate-900 leading-[0.9] mb-8">
+            <h2 className="text-3xl md:text-6xl font-black uppercase tracking-tighter text-slate-900 mb-8">
               საკუთარი <br /> 
-              <span className="text-emerald-500 italic">ციფრული ლაბორატორია</span>
+              <span className="text-emerald-500">ციფრული ლაბორატორია</span>
             </h2>
             <p className="text-slate-500 text-lg font-medium leading-relaxed mb-6">
               ჩვენი კლინიკის ბაზაზე მოქმედი ულტრათანამედროვე ლაბორატორია საშუალებას გვაძლევს შევამციროთ მკურნალობის დრო და მივიღოთ უპრეცედენტო სიზუსტე.

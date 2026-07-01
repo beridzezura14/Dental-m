@@ -36,7 +36,11 @@ export default function GlobalLoader() {
     if (displayProgress >= 100) {
       const timer = setTimeout(() => {
         setFadeOut(true);
-        setTimeout(() => setShow(false), 800);
+        setTimeout(() => {
+          setShow(false);
+          document.documentElement.classList.add("dentalm-loader-complete");
+          window.dispatchEvent(new Event("dentalm:loader-complete"));
+        }, 800);
       }, 400);
       return () => clearTimeout(timer);
     }
@@ -46,6 +50,7 @@ export default function GlobalLoader() {
 
   return (
     <div 
+      data-site-loader
       className={`fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-white transition-all duration-1000 ${
         fadeOut ? "opacity-0 invisible scale-110" : "opacity-100 visible"
       }`}
@@ -83,8 +88,8 @@ export default function GlobalLoader() {
         </div>
 
         <div className="mt-10 text-center">
-          <h2 className="text-3xl font-black text-slate-900 tracking-tighter uppercase italic">
-            Dental <span className="text-emerald-500 not-italic">M</span>
+          <h2 className="text-3xl font-black text-slate-900 tracking-tighter uppercase">
+            Dental <span className="text-emerald-500">M</span>
           </h2>
           <div className="mt-2 flex items-center justify-center gap-2">
             <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-bounce"></span>

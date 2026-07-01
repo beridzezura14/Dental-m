@@ -36,9 +36,9 @@ const Doctors = () => {
               <span className="w-8 h-[1px] bg-emerald-600"></span> 
               გუნდი
             </h3>
-            <h2 className="text-3xl md:text-7xl font-black uppercase tracking-tighter leading-[0.9]">
+            <h2 className="text-3xl md:text-7xl font-black uppercase tracking-tighter">
               პროფესიონალი <br /> 
-              <span className="text-emerald-500 italic">ექსპერტები</span>
+              <span className="text-emerald-500">ექსპერტები</span>
             </h2>
           </div>
           <p className="text-slate-500 text-lg max-w-xs font-medium leading-tight">
@@ -113,7 +113,7 @@ const Doctors = () => {
                 <p className="text-emerald-500 font-mono text-[10px] uppercase tracking-widest font-bold mb-2">
                   {dr.role}
                 </p>
-                <h4 className="text-2xl font-black uppercase tracking-tighter italic leading-none">
+                <h4 className="text-2xl font-black uppercase tracking-tighter">
                   {dr.name}
                 </h4>
                 <p className="text-slate-500 text-sm mt-4 leading-relaxed max-w-xs mx-auto md:mx-0 font-medium">

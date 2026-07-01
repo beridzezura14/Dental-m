@@ -38,8 +38,8 @@ const ContactMap = () => {
             <span className="w-8 h-[1px] bg-emerald-600"></span> 
             ლოკაცია და ჯავშანი
           </h3>
-          <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter text-slate-900 leading-none">
-            ჩაეწერეთ <span className="text-emerald-500 italic text-stroke-slate">ვიზიტზე</span>
+          <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter text-slate-900">
+            ჩაეწერეთ <span className="text-emerald-500 text-stroke-slate">ვიზიტზე</span>
           </h2>
         </div>
 
@@ -155,7 +155,7 @@ const ContactMap = () => {
                     <CheckCircle2 size={40} />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-black uppercase tracking-tighter text-slate-900 leading-none">მადლობა!</h3>
+                    <h3 className="text-2xl font-black uppercase tracking-tighter text-slate-900">მადლობა!</h3>
                     <p className="text-slate-500 font-bold uppercase tracking-widest text-[10px] mt-4">თქვენი მოთხოვნა მიღებულია</p>
                     <p className="text-slate-400 text-sm mt-2">ჩვენი ადმინისტრატორი მალე დაგიკავშირდებათ</p>
                   </div>

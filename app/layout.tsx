@@ -2,9 +2,16 @@ import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import GlobalLoader from "./components/GlobalLoader";
+import SiteAnimations from "./components/SiteAnimations";
 import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 
 const inter = Inter({ subsets: ["latin"] });
+const caps = localFont({
+  src: [{ path: "../public/Fonts/caps.woff2", weight: "400", style: "normal" }],
+  variable: "--font-caps",
+  display: "swap",
+});
 
 export const metadata = {
   title: {
@@ -38,8 +45,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ka" className="scroll-smooth">
-      <body className={`${inter.className} antialiased overflow-x-hidden`}>
+      <body className={`${inter.className} ${caps.variable} antialiased overflow-x-hidden`}>
         <GlobalLoader />
+        <SiteAnimations />
         <Header />
         <main className="min-h-screen bg-white">
           {children}

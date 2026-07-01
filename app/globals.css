@@ -3,3 +3,19 @@
 html {
     scroll-behavior: smooth
 }
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-caps), sans-serif;
+}
+
+html:not(.dentalm-loader-complete) header,
+html:not(.dentalm-loader-complete) .hero-photo,
+html:not(.dentalm-loader-complete) .hero-copy h2,
+html:not(.dentalm-loader-complete) .hero-copy p,
+html:not(.dentalm-loader-complete) .hero-card {
+    opacity: 0 !important;
+    visibility: hidden !important;
+}

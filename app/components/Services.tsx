@@ -75,9 +75,9 @@ const Services = () => {
             <span className="relative w-8 h-[1px] bg-emerald-600"></span> 
             ჩვენი სერვისები
           </h3>
-          <h2 className="text-3xl md:text-7xl font-black uppercase tracking-tighter text-slate-900 leading-[0.9]">
+          <h2 className="text-3xl md:text-7xl font-black uppercase tracking-tighter text-slate-900">
             თანამედროვე <br /> 
-            <span className="text-emerald-500 italic">სტომატოლოგია</span>
+            <span className="text-emerald-500">სტომატოლოგია</span>
           </h2>
         </div>
 
@@ -97,7 +97,7 @@ const Services = () => {
                   {s.tag}
                 </span>
 
-                <h3 className="text-xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                <h3 className="text-xl mt-2.5 font-black text-slate-900 uppercase tracking-tighter">
                   {s.title}
                 </h3>
                 
