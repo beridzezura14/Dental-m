@@ -7,20 +7,19 @@ const doctors = [
     name: "დრ. ელენე დავითაძე",
     role: "იმპლანტოლოგი",
     desc: "15 წლიანი გამოცდილება ციფრულ იმპლანტოლოგიაში.",
-    img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=1974",
+    img: "/doctor-2-anrastudio.png",
   },
   {
     name: "დრ. გიორგი ბერიძე",
     role: "ორთოდონტი",
     desc: "ესთეტიკური ბრეკეტ-სისტემების და ელაინერების სპეციალისტი.",
-    img: "https://images.unsplash.com/photo-1674775372058-c4c8813c6611?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGRlbnRhbCUyMGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    img: "/doctor-3-anrastudio.png",
   },
   {
     name: "დრ. ნინო კაპანაძე",
     role: "თერაპევტი",
     desc: "კბილების მხატვრული რესტავრაციისა და ენდოდონტიის ექსპერტი.",
-    // განახლებული, უფრო საიმედო ლინკი მესამე ექიმისთვის:
-    img: "https://plus.unsplash.com/premium_photo-1702598451347-dbfd581f5041?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTd8fGRlbnRhbCUyMGRvY3RvciUyMHdvbWFufGVufDB8fDB8fHww",
+    img: "/doctor-1-anrastudio.png",
   }
 ];
 
