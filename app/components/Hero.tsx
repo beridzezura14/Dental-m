@@ -70,15 +70,16 @@ export default function Hero() {
         <img
           src="/about.jpeg"
           alt="Dental M doctor treating a patient"
-          className="hero-photo absolute inset-y-0 right-0 hidden h-full w-[68vw] object-cover object-center opacity-90 xl:block"
+          className="hero-photo absolute inset-y-0 right-0 h-full w-full object-cover object-[58%_center] opacity-90 xl:w-[68vw] xl:object-center"
         />
         {/* <div className="absolute inset-0 hidden bg-gradient-to-r from-black via-[#052c1e]/92 via-45% to-transparent xl:block" /> */}
-        <div className="absolute inset-0 hidden bg-gradient-to-b from-black/55 via-transparent to-black/15 xl:block" /> 
+        <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/30 to-black/35 xl:via-transparent xl:to-black/15" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/55 to-transparent xl:hidden" />
       </div>
 
       <div className="absolute inset-0 p-8 md:p-16 z-30 pointer-events-none">
-        <div className="hero-copy absolute left-8 md:left-16 top-1/2 -translate-y-1/2 ">
-          <h2 className="section-heading text-white text-3xl md:text-5xl lg:text-6xl 2xl:text-7xl uppercase overflow-hidden">
+        <div className="hero-copy absolute left-8 right-8 md:right-auto md:left-16 top-1/2 -translate-y-1/2 ">
+          <h2 className="section-heading text-white text-4xl md:text-5xl lg:text-6xl 2xl:text-7xl uppercase overflow-hidden">
             <span className="hero-title-line block">Smile with</span>
             <span className="hero-title-line block text-emerald-500">
               confidence
