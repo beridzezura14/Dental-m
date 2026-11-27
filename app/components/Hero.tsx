@@ -78,16 +78,16 @@ export default function Hero() {
 
       <div className="absolute inset-0 p-8 md:p-16 z-30 pointer-events-none">
         <div className="hero-copy absolute left-8 md:left-16 top-1/2 -translate-y-1/2 ">
-          <h2 className="text-white text-3xl md:text-5xl lg:text-6xl 2xl:text-7xl font-extrabold tracking-tighter uppercase overflow-hidden">
-            <span className="hero-title-line block">იგრძენი თავი!</span>
+          <h2 className="section-heading text-white text-3xl md:text-5xl lg:text-6xl 2xl:text-7xl uppercase overflow-hidden">
+            <span className="hero-title-line block">Smile with</span>
             <span className="hero-title-line block text-emerald-500">
-              თავდაჯერებულად
+              confidence
             </span>
           </h2>
 
           <p className="hero-desc text-white/70 mt-6 max-w-sm text-sm md:text-base leading-relaxed font-medium">
-            თქვენი სტომატოლოგიური ჯანმრთელობა ჩვენი პრიორიტეტია.
-            გამოსცადეთ თანამედროვე ტექნოლოგიები Dental M-ში.
+            Your oral health comes first.
+            Discover personalized care and digital dentistry at Dental M.
           </p>
         </div>
 
@@ -96,16 +96,16 @@ export default function Hero() {
             <div className="flex items-center gap-2 mb-3">
               <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
               <p className="text-[10px] uppercase opacity-60 tracking-[0.3em] font-bold">
-                გამოცდილი ექიმები
+                Meet the team
               </p>
             </div>
 
             <p className="text-2xl font-black tracking-tight">
-              დრ. ნინო კაპანაძე
+              Dr. Nino Kapanadze
             </p>
 
             <p className="text-xs opacity-80 mt-1 w-[250px] font-medium text-emerald-400">
-              კბილების მხატვრული რესტავრაციისა და ენდოდონტიის ექსპერტი.
+              Specializes in cosmetic restorations and root canal treatment.
             </p>
           </div>
         </div> */}

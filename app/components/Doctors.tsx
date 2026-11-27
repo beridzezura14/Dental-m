@@ -4,21 +4,21 @@ import { Star } from 'lucide-react'; // Star ხატულა ვტოვე�
 
 const doctors = [
   {
-    name: "დრ. ელენე დავითაძე",
-    role: "იმპლანტოლოგი",
-    desc: "15 წლიანი გამოცდილება ციფრულ იმპლანტოლოგიაში.",
+    name: "Dr. Elene Davitadze",
+    role: "Implant dentist",
+    desc: "15 years of experience in digital implant dentistry.",
     img: "/doctor-2-anrastudio.png",
   },
   {
-    name: "დრ. გიორგი ბერიძე",
-    role: "ორთოდონტი",
-    desc: "ესთეტიკური ბრეკეტ-სისტემების და ელაინერების სპეციალისტი.",
+    name: "Dr. Giorgi Beridze",
+    role: "Orthodontist",
+    desc: "Specializes in aesthetic braces and clear aligners.",
     img: "/doctor-3-anrastudio.png",
   },
   {
-    name: "დრ. ნინო კაპანაძე",
-    role: "თერაპევტი",
-    desc: "კბილების მხატვრული რესტავრაციისა და ენდოდონტიის ექსპერტი.",
+    name: "Dr. Nino Kapanadze",
+    role: "Restorative dentist",
+    desc: "Specializes in cosmetic restorations and root canal treatment.",
     img: "/doctor-1-anrastudio.png",
   }
 ];
@@ -31,17 +31,13 @@ const Doctors = () => {
         {/* სათაური */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
           <div className="max-w-xl">
-            <h3 className="text-emerald-600 font-mono text-[10px] uppercase tracking-[0.5em] font-bold mb-4 flex items-center gap-2">
-              <span className="w-8 h-[1px] bg-emerald-600"></span> 
-              გუნდი
-            </h3>
-            <h2 className="text-3xl md:text-7xl font-black uppercase tracking-tighter">
-              პროფესიონალი <br /> 
-              <span className="text-emerald-500">ექსპერტები</span>
+            <h2 className="section-heading text-3xl md:text-7xl uppercase">
+              Meet our <br /> 
+              <span className="text-emerald-500">dentists</span>
             </h2>
           </div>
           <p className="text-slate-500 text-lg max-w-xs font-medium leading-tight">
-            საუკეთესო სპეციალისტები, რომლებიც ზრუნავენ თქვენს კომფორტზე.
+            Get to know the specialists who will look after you.
           </p>
         </div>
 

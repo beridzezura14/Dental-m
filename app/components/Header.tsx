@@ -1,4 +1,5 @@
 "use client";
+import Brand from "./Brand";
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
@@ -22,10 +23,10 @@ const Header = () => {
   }, [isOpen]);
 
   const navItems = [
-    { name: 'ჩვენს შესახებ', href: '#about' },
-    { name: 'მომსახურება', href: '#services' },
-    { name: 'ექიმები', href: '#doctors' },
-    { name: 'კონტაქტი', href: '#contact' }
+    { name: 'About us', href: '#about' },
+    { name: 'Treatments', href: '#services' },
+    { name: 'Dentists', href: '#doctors' },
+    { name: 'Contact', href: '#contact' }
   ];
 
   return (
@@ -41,12 +42,7 @@ const Header = () => {
           
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 bg-emerald-500 rounded-xl flex items-center justify-center font-black text-white transform group-hover:rotate-12 transition-all duration-300">
-              D
-            </div>
-            <span className="text-white font-bold tracking-tighter text-2xl uppercase">
-              Dental<span className="text-emerald-500 italic">M</span>
-            </span>
+            <span className="text-3xl text-white"><Brand /></span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -75,7 +71,7 @@ const Header = () => {
                   : "bg-white text-slate-950 hover:bg-emerald-500 hover:text-white"
               }`}
             >
-              ვიზიტის დაჯავშნა
+              Book a visit
             </a>
 
             {/* Hamburger Menu Icon */}
@@ -114,7 +110,7 @@ const Header = () => {
           className="mt-8 bg-emerald-500 text-white px-14 py-5 rounded-2xl font-black uppercase tracking-widest shadow-2xl shadow-emerald-500/40 active:scale-95"
           style={{ opacity: isOpen ? 1 : 0, transitionDelay: '250ms' }}
         >
-          ვიზიტის დაჯავშნა
+          Book a visit
         </a>
       </div>
     </>

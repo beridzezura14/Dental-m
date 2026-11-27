@@ -11,6 +11,38 @@ h4 {
     font-family: var(--font-caps), sans-serif;
 }
 
+main :is(h1, h2, h3, h4) {
+    font-family: inherit;
+    font-weight: 900;
+}
+
+main .section-heading {
+    font-family: var(--font-display), sans-serif;
+    font-weight: 900;
+    font-synthesis: none;
+    letter-spacing: -0.035em;
+    line-height: 0.98;
+}
+
+@media (min-width: 1024px) {
+    .hero-copy .section-heading {
+        font-size: 80px;
+        white-space: nowrap;
+    }
+}
+
+@media (min-width: 1440px) {
+    .hero-copy .section-heading {
+        font-size: 112px;
+    }
+}
+
+@media (min-width: 1920px) {
+    .hero-copy .section-heading {
+        font-size: 144px;
+    }
+}
+
 html:not(.dentalm-loader-complete) header,
 html:not(.dentalm-loader-complete) .hero-photo,
 html:not(.dentalm-loader-complete) .hero-copy h2,

@@ -4,36 +4,36 @@ import { Plus, Minus } from 'lucide-react';
 
 const faqs = [
   { 
-    q: "მტკივნეულია თუ არა იმპლანტაცია?", 
-    a: "თანამედროვე ანესთეზიის პირობებში პროცედურა სრულიად უმტკივნეულოა. პაციენტების უმრავლესობა მხოლოდ მცირე დისკომფორტს გრძნობს, რაც ჩვეულებრივ ექსტრაქციაზე ნაკლებია." 
+    q: "Does implant surgery hurt?", 
+    a: "We use local anesthesia during treatment. Some discomfort is common afterward." 
   },
   { 
-    q: "რა დრო სჭირდება კბილების გათეთრებას?", 
-    a: "კლინიკური გათეთრება საშუალოდ 45-60 წუთს გრძელდება. ჩვენ ვიყენებთ უსაფრთხო ტექნოლოგიებს, რომლებიც არ აზიანებს ემალს და შედეგი მომენტალურად ჩანს." 
+    q: "How long does whitening take?", 
+    a: "An in-office whitening session typically takes 45 to 60 minutes. Results are usually visible after the visit." 
   },
   { 
-    q: "მოქმედებს თუ არა განვადება?", 
-    a: "დიახ, ჩვენ ვთანამშრომლობთ წამყვან ქართულ ბანკებთან (საქართველოს ბანკი, თიბისი) და გთავაზობთ მოქნილ, თქვენზე მორგებულ განვადების პირობებს." 
+    q: "Do you offer payment plans?", 
+    a: "We work with Bank of Georgia and TBC Bank to offer installment plans." 
   },
   { 
-    q: "რა ასაკიდან არის რეკომენდებული ბრეკეტების გაკეთება?", 
-    a: "კონსულტაცია სასურველია 7-8 წლის ასაკიდან, თუმცა ორთოდონტიული მკურნალობა (ბრეკეტები ან ელაინერები) ეფექტურია ნებისმიერ ასაკში, როგორც ბავშვებისთვის, ისე მოზრდილებისთვის." 
+    q: "When should children see an orthodontist?", 
+    a: "An initial consultation around age seven or eight can help with planning. Braces and aligners are also available for adults." 
   },
   { 
-    q: "რამდენად ხშირად არის საჭირო პროფესიული წმენდა?", 
-    a: "იდეალური ღიმილისა და ჯანმრთელობის შესანარჩუნებლად, პროფესიული ჰიგიენური წმენდა (Air-Flow და სკალერი) რეკომენდებულია 6 თვეში ერთხელ." 
+    q: "How often should I book a cleaning?", 
+    a: "A visit every six months is common. Your dentist can recommend an interval based on your oral health." 
   },
   { 
-    q: "რა განსხვავებაა ვინირებსა და ლუმინირებს შორის?", 
-    a: "ვინირები მოითხოვს კბილის მცირე პრეპარირებას, ხოლო ლუმინირები უფრო თხელია და ხშირ შემთხვევაში კბილის დამუშავების გარეშეც მაგრდება. შერჩევა ხდება ინდივიდუალურად." 
+    q: "How do veneers and Lumineers differ?", 
+    a: "Conventional veneers often require some enamel preparation. Lumineers are thinner and may require less preparation. Your dentist can explain which suits your teeth." 
   },
   { 
-    q: "გაქვთ თუ არა უფასო კონსულტაცია?", 
-    a: "ჩვენს კლინიკაში პირველადი კონსულტაცია და მკურნალობის გეგმის შედგენა ხდება მაღალკვალიფიციური ექიმების მიერ. დეტალებისთვის გთხოვთ დაგვიკავშირდეთ." 
+    q: "Is the first consultation free?", 
+    a: "Our dentists provide an initial assessment and treatment plan. Contact the clinic for details." 
   },
   { 
-    q: "რამდენი წელი ძლებს კბილის იმპლანტი?", 
-    a: "სწორი მოვლისა და ჰიგიენის პირობებში, თანამედროვე ტიტანის იმპლანტები გათვლილია მთელი ცხოვრების მანძილზე გამოსაყენებლად." 
+    q: "How long can an implant last?", 
+    a: "Titanium implants are designed for long-term use. Their lifespan depends on oral hygiene and ongoing care." 
   }
 ];
 
@@ -44,11 +44,10 @@ const FAQ = () => {
     <section className="py-32 px-6 bg-slate-50">
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-20">
-        <h2 className="text-3xl md:text-6xl font-black uppercase tracking-tighter text-slate-900 mb-8">
-            ხშირად დასმული <br /> 
-            <span className="text-emerald-500">შეკითხვები</span>
+        <h2 className="section-heading text-3xl md:text-6xl uppercase text-slate-900 mb-8">
+            Frequently asked <br /> 
+            <span className="text-emerald-500">questions</span>
         </h2>
-          <p className="text-slate-400 font-mono text-[10px] uppercase tracking-[0.4em] mt-4">ხშირად დასმული კითხვები</p>
         </div>
 
         <div className="space-y-4">

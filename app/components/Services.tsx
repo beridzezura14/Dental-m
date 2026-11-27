@@ -7,60 +7,60 @@ import {
 
 const services = [
   {
-    title: "3D ციფრული სკანირება",
-    desc: "უსწრაფესი 3D სკანირება მაქსიმალური სიზუსტისთვის, ტრადიციული ყალიბების გარეშე.",
+    title: "3D digital scanning",
+    desc: "Fast, detailed scans replace traditional dental impressions.",
     icon: <Scan size={32} />,
-    tag: "ტექნოლოგია",
-    price: "80 ₾-დან"
+    tag: "Technology",
+    price: "From GEL 80"
   },
   {
-    title: "ესთეტიკური რესტავრაცია",
-    desc: "ღიმილის ციფრული მოდელირება და ფორმის აღდგენა სახის ნაკვთების მიხედვით.",
+    title: "Cosmetic restorations",
+    desc: "Digital smile design helps us shape restorations to your features.",
     icon: <Sparkles size={32} />,
-    tag: "დიზაინი",
-    price: "150 ₾-დან"
+    tag: "Design",
+    price: "From GEL 150"
   },
   {
-    title: "იმპლანტოლოგია",
-    desc: "უმაღლესი ხარისხის პრემიუმ იმპლანტები, რომლებიც მთელი ცხოვრება მოგემსახურებათ.",
+    title: "Dental implants",
+    desc: "Durable implants designed to replace missing teeth.",
     icon: <ShieldPlus size={32} />,
-    tag: "ქირურგია",
-    price: "900 ₾-დან"
+    tag: "Surgery",
+    price: "From GEL 900"
   },
   {
-    title: "მიკროსკოპული ენდოდონტია",
-    desc: "არხების მკურნალობა მიკროსკოპის ქვეშ - მაქსიმალური სიზუსტე და გარანტია.",
+    title: "Microscopic endodontics",
+    desc: "Root canal treatment under magnification for precise care.",
     icon: <Microscope size={32} />,
-    tag: "თერაპია",
-    price: "200 ₾-დან"
+    tag: "Treatment",
+    price: "From GEL 200"
   },
   {
-    title: "კბილების დაბჟენა (პლომბი)",
-    desc: "უახლესი ჰელიო-მასალებით კბილის ანატომიური ფორმის იდეალური აღდგენა.",
+    title: "Dental fillings",
+    desc: "Light-cured fillings restore the natural shape of a tooth.",
     icon: <Layers size={32} />,
-    tag: "თერაპია",
-    price: "100 ₾-დან"
+    tag: "Treatment",
+    price: "From GEL 100"
   },
   {
-    title: "პროფესიული წმენდა",
-    desc: "Air-Flow და ულტრაბგერითი აპარატით ნადებისა და ქვების სრული მოცილება.",
+    title: "Professional cleaning",
+    desc: "Air polishing and ultrasonic scaling remove plaque and tartar.",
     icon: <Brush size={32} />,
-    tag: "ჰიგიენა",
-    price: "120 ₾-დან"
+    tag: "Hygiene",
+    price: "From GEL 120"
   },
   {
-    title: "კბილის ექსტრაქცია",
-    desc: "რთული და მარტივი კბილის ამოღება უმტკივნეულოდ, სწრაფი რეაბილიტაციით.",
+    title: "Tooth extraction",
+    desc: "Care for simple and complex extractions, with guidance through recovery.",
     icon: <Syringe size={32} />,
-    tag: "ქირურგია",
-    price: "70 ₾-დან"
+    tag: "Surgery",
+    price: "From GEL 70"
   },
   {
-    title: "კონსულტაცია & დიაგნოსტიკა",
-    desc: "სრულყოფილი გამოკვლევა, მკურნალობის გეგმის შედგენა და 3D ვიზუალიზაცია.",
+    title: "Consultation and diagnostics",
+    desc: "A detailed examination, a treatment plan and 3D imaging.",
     icon: <Stethoscope size={32} />,
-    tag: "დიაგნოსტიკა",
-    price: "უფასო"
+    tag: "Diagnostics",
+    price: "Free"
   }
 ];
 
@@ -71,13 +71,9 @@ const Services = () => {
         
         {/* სათაური */}
         <div className="mb-20">
-          <h3 className="text-emerald-600 font-mono text-[10px] uppercase tracking-[0.5em] font-bold mb-4">
-            <span className="relative w-8 h-[1px] bg-emerald-600"></span> 
-            ჩვენი სერვისები
-          </h3>
-          <h2 className="text-3xl md:text-7xl font-black uppercase tracking-tighter text-slate-900">
-            თანამედროვე <br /> 
-            <span className="text-emerald-500">სტომატოლოგია</span>
+          <h2 className="section-heading text-3xl md:text-7xl uppercase text-slate-900">
+            Modern <br /> 
+            <span className="text-emerald-500">dentistry</span>
           </h2>
         </div>
 

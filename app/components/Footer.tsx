@@ -1,4 +1,5 @@
 "use client";
+import Brand from "./Brand";
 import React from 'react';
 import { Phone, Mail, MapPin, Clock, ArrowUpRight } from 'lucide-react';
 
@@ -12,10 +13,10 @@ const Footer = () => {
           {/* ბრენდის ნაწილი */}
           <div className="lg:col-span-5">
             <h2 className="text-4xl font-black uppercase tracking-tighter mb-8">
-              DENTAL <span className="text-emerald-500">M</span>
+            <Brand />
             </h2>
             <p className="text-slate-400 text-lg leading-relaxed max-w-sm mb-10 font-medium">
-              უმაღლესი ხარისხის სტომატოლოგიური მომსახურება, ციფრული სიზუსტე და თქვენზე მორგებული გარემო.
+              Personal dental care in Tbilisi, guided by precise digital planning.
             </p>
             
             {/* სოციალური ქსელები (SVG Icons) */}
@@ -40,9 +41,9 @@ const Footer = () => {
 
           {/* სწრაფი ლინკები */}
           <div className="lg:col-span-3">
-            <h4 className="text-[10px] uppercase font-black tracking-[0.3em] text-emerald-500 mb-8">ნავიგაცია</h4>
+            <h4 className="text-[10px] uppercase font-black tracking-[0.3em] text-emerald-500 mb-8">Navigation</h4>
             <ul className="space-y-4">
-              {['მთავარი', 'მომსახურება', 'ექიმები', 'გალერეა', 'კონტაქტი'].map((item) => (
+              {['Home', 'Treatments', 'Dentists', 'Gallery', 'Contact'].map((item) => (
                 <li key={item}>
                   <a href="#" className="group flex items-center justify-between text-slate-300 hover:text-white font-bold transition-colors">
                     {item}
@@ -55,11 +56,11 @@ const Footer = () => {
 
           {/* კონტაქტი */}
           <div className="lg:col-span-4">
-            <h4 className="text-[10px] uppercase font-black tracking-[0.3em] text-emerald-500 mb-8">სწრაფი კონტაქტი</h4>
+            <h4 className="text-[10px] uppercase font-black tracking-[0.3em] text-emerald-500 mb-8">Contact us</h4>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
                 <MapPin size={18} className="text-emerald-500 shrink-0 mt-1" />
-                <p className="text-slate-300 font-bold leading-tight">თბილისი, ვაჟა-ფშაველას გამზირი</p>
+                <p className="text-slate-300 font-bold leading-tight">Vazha-Pshavela Avenue, Tbilisi</p>
               </div>
               <div className="flex items-center gap-4">
                 <Phone size={18} className="text-emerald-500 shrink-0" />
@@ -67,7 +68,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center gap-4">
                 <Clock size={18} className="text-emerald-500 shrink-0" />
-                <p className="text-slate-300 font-bold">10:00 - 20:00 (ყოველდღე)</p>
+                <p className="text-slate-300 font-bold">10:00 – 20:00 daily</p>
               </div>
             </div>
           </div>
@@ -77,11 +78,11 @@ const Footer = () => {
         {/* ქვედა ზოლი */}
         <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-slate-500 text-[10px] font-bold uppercase tracking-[0.2em]">
-            © 2026 DENTAL M. დამზადებულია ANRA Studio-ს მიერ.
+            © 2026 Dental M. Website by ANRA Studio.
           </p>
           <div className="flex gap-8">
-            <a href="#" className="text-slate-500 text-[10px] uppercase font-bold tracking-widest hover:text-emerald-500 transition-colors underline decoration-white/5 underline-offset-8">წესები</a>
-            <a href="#" className="text-slate-500 text-[10px] uppercase font-bold tracking-widest hover:text-emerald-500 transition-colors underline decoration-white/5 underline-offset-8">კონფიდენციალურობა</a>
+            <a href="#" className="text-slate-500 text-[10px] uppercase font-bold tracking-widest hover:text-emerald-500 transition-colors underline decoration-white/5 underline-offset-8">Terms</a>
+            <a href="#" className="text-slate-500 text-[10px] uppercase font-bold tracking-widest hover:text-emerald-500 transition-colors underline decoration-white/5 underline-offset-8">Privacy</a>
           </div>
         </div>
 

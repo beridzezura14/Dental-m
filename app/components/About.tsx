@@ -10,17 +10,13 @@ const About = () => {
         {/* ზედა ნაწილი: სათაური და მოკლე ტექსტი */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-20 gap-8">
             <div className="max-w-2xl">
-            <h3 className="text-emerald-600 font-mono text-[10px] uppercase tracking-[0.5em] font-bold mb-4 flex items-center gap-2">
-                <span className="w-8 h-[1px] bg-emerald-600"></span> 
-                პრემიუმ სტომატოლოგია
-            </h3>
-            <h2 className="text-4xl md:text-7xl font-black tracking-tighter uppercase text-slate-900">
-                ციფრული <br /> 
-                <span className="text-emerald-500">სიზუსტე</span>
+            <h2 className="section-heading text-4xl md:text-7xl uppercase text-slate-900">
+                Digital <br /> 
+                <span className="text-emerald-500">precision</span>
             </h2>
             </div>
           <p className="text-slate-500 text-lg max-w-sm font-medium leading-tight">
-            ჩვენ ვიყენებთ უახლეს 3D ტექნოლოგიებს, რათა თქვენი ღიმილი იყოს იდეალურად სიმეტრიული და ბუნებრივი.
+            We use 3D scans to plan restorations that suit the shape and symmetry of your smile.
           </p>
         </div>
 
@@ -34,8 +30,7 @@ const About = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
             
             <div className="absolute bottom-10 left-10 text-white">
-              <p className="text-xs uppercase tracking-widest opacity-70 mb-2">Our Philosophy</p>
-              <h4 className="text-3xl font-bold max-w-lg z-10 relative mb-10">სადაც ტექნოლოგია ხვდება ხელოვნებას.</h4>
+              <h4 className="text-3xl font-bold max-w-lg z-10 relative mb-10">Where technology meets craftsmanship.</h4>
             </div>
           </div>
 
@@ -50,7 +45,7 @@ const About = () => {
               </div>
               <div>
                 <span className="text-6xl font-black block leading-none">25+</span>
-                <p className="text-xs uppercase tracking-widest font-bold opacity-80 mt-2">საერთაშორისო ჯილდო</p>
+                <p className="text-xs uppercase tracking-widest font-bold opacity-80 mt-2">International awards</p>
               </div>
             </div>
 
@@ -58,11 +53,10 @@ const About = () => {
             <div className="bg-slate-900 rounded-[3rem] p-10 text-white flex flex-col justify-between overflow-hidden relative">
               <Activity className="absolute -right-4 -top-4 text-white/5" size={150} />
               <div className="relative z-10">
-                <p className="text-emerald-400 font-mono text-[10px] uppercase tracking-widest mb-4">Quality First</p>
-                <h4 className="text-xl font-bold">ISO სერტიფიცირებული სტანდარტები</h4>
+                <h4 className="text-xl font-bold">ISO-certified standards</h4>
               </div>
               <button className="relative z-10 w-fit text-[13px] uppercase tracking-widest font-bold border-b border-emerald-500 pb-1 hover:text-emerald-500 transition-colors cursor-pointer ">
-                დეტალები
+                Details
               </button>
             </div>
 
@@ -74,8 +68,8 @@ const About = () => {
           {[
             { lab: "Experience", count: 12, suffix: " Years" },
             { lab: "Patients", count: 15000, suffix: "+", format: "comma" },
-            { lab: "Doctors", count: 8, suffix: " Expert" },
-            { lab: "Labs", count: 2, suffix: " Modern" },
+            { lab: "Doctors", count: 8, suffix: "" },
+            { lab: "Labs", count: 2, suffix: "" },
           ].map((item, i) => (
             <div key={i} className="group rounded-[1.75rem] border border-slate-200 bg-slate-50 p-6 transition-all duration-500 hover:bg-white hover:shadow-lg hover:shadow-slate-200/70">
               <p className="text-[10px] uppercase tracking-[0.24em] text-slate-400 font-bold">{item.lab}</p>

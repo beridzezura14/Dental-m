@@ -1,4 +1,5 @@
 "use client";
+import Brand from "./Brand";
 import { useEffect, useState } from "react";
 import { useProgress } from "@react-three/drei";
 
@@ -89,12 +90,12 @@ export default function GlobalLoader() {
 
         <div className="mt-10 text-center">
           <h2 className="text-3xl font-black text-slate-900 tracking-tighter uppercase">
-            Dental <span className="text-emerald-500">M</span>
+            <Brand dark />
           </h2>
           <div className="mt-2 flex items-center justify-center gap-2">
             <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-bounce"></span>
             <p className="text-slate-400 font-mono text-[10px] uppercase tracking-[0.4em]">
-              იტვირთება
+              Loading
             </p>
           </div>
         </div>
